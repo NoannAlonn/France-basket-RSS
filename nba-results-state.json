@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-11-28T11:09:16.725Z",
+  "lastBuildAt": "2026-11-29T00:29:16.413Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -3697,6 +3697,17 @@
       "startAt": "2026-11-24T03:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910045/spurs-kings",
       "publishedAt": "2026-11-24T15:29:31.471Z"
+    },
+    "401910046": {
+      "id": "401910046",
+      "seasonType": "NBA",
+      "home": "Washington Wizards",
+      "away": "Orlando Magic",
+      "homeScore": "91",
+      "awayScore": "116",
+      "startAt": "2026-11-28T22:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910046/magic-wizards",
+      "publishedAt": "2026-11-29T00:29:16.413Z"
     },
     "401914101": {
       "id": "401914101",

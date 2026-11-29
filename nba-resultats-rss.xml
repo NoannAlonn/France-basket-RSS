@@ -5,8 +5,17 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 28 Nov 2026 11:09:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:29:16 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — Orlando Magic 116–91 Washington Wizards</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910046/magic-wizards</link>
+      <guid isPermaLink="false">nba-result-401910046</guid>
+      <pubDate>Sun, 29 Nov 2026 00:29:16 GMT</pubDate>
+      <description>Résultat final NBA : Orlando Magic 116–91 Washington Wizards. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Milwaukee Bucks 98–113 Detroit Pistons</title>
       <link>https://www.espn.com/nba/game/_/gameId/401909327/bucks-pistons</link>
@@ -1075,15 +1084,6 @@
       <guid isPermaLink="false">nba-result-401909970</guid>
       <pubDate>Thu, 12 Nov 2026 03:53:02 GMT</pubDate>
       <description>Résultat final NBA : Denver Nuggets 123–118 Memphis Grizzlies. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Los Angeles Lakers 123–112 Milwaukee Bucks</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401909971/lakers-bucks</link>
-      <guid isPermaLink="false">nba-result-401909971</guid>
-      <pubDate>Thu, 12 Nov 2026 03:53:02 GMT</pubDate>
-      <description>Résultat final NBA : Los Angeles Lakers 123–112 Milwaukee Bucks. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>
