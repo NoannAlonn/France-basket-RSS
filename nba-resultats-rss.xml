@@ -5,8 +5,17 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:07:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:30:12 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — Minnesota Timberwolves 116–98 Sacramento Kings</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910060/timberwolves-kings</link>
+      <guid isPermaLink="false">nba-result-401910060</guid>
+      <pubDate>Mon, 30 Nov 2026 15:30:12 GMT</pubDate>
+      <description>Résultat final NBA : Minnesota Timberwolves 116–98 Sacramento Kings. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Los Angeles Lakers 103–95 Memphis Grizzlies</title>
       <link>https://www.espn.com/nba/game/_/gameId/401910051/lakers-grizzlies</link>
@@ -1075,15 +1084,6 @@
       <guid isPermaLink="false">nba-result-401909302</guid>
       <pubDate>Sat, 14 Nov 2026 08:28:14 GMT</pubDate>
       <description>Résultat final NBA : Golden State Warriors 85–123 San Antonio Spurs. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Portland Trail Blazers 120–107 Sacramento Kings</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401909303/trail-blazers-kings</link>
-      <guid isPermaLink="false">nba-result-401909303</guid>
-      <pubDate>Sat, 14 Nov 2026 08:28:14 GMT</pubDate>
-      <description>Résultat final NBA : Portland Trail Blazers 120–107 Sacramento Kings. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>
