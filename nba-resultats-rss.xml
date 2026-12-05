@@ -5,8 +5,17 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:07:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:01 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — San Antonio Spurs 129–122 Dallas Mavericks</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401909451/spurs-mavericks</link>
+      <guid isPermaLink="false">nba-result-401909451</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:01 GMT</pubDate>
+      <description>Résultat final NBA : San Antonio Spurs 129–122 Dallas Mavericks. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Philadelphia 76ers 98–107 Atlanta Hawks</title>
       <link>https://www.espn.com/nba/game/_/gameId/401909450/76ers-hawks</link>
@@ -1075,15 +1084,6 @@
       <guid isPermaLink="false">nba-result-401910004</guid>
       <pubDate>Wed, 18 Nov 2026 10:45:32 GMT</pubDate>
       <description>Résultat final NBA : Detroit Pistons 105–93 San Antonio Spurs. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Charlotte Hornets 114–118 Los Angeles Lakers</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910005/hornets-lakers</link>
-      <guid isPermaLink="false">nba-result-401910005</guid>
-      <pubDate>Wed, 18 Nov 2026 10:45:32 GMT</pubDate>
-      <description>Résultat final NBA : Charlotte Hornets 114–118 Los Angeles Lakers. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>

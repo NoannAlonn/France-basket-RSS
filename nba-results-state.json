@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-05T03:07:23.570Z",
+  "lastBuildAt": "2026-12-05T12:00:01.077Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -1376,6 +1376,17 @@
       "startAt": "2026-12-05T00:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401909450/76ers-hawks",
       "publishedAt": "2026-12-05T03:07:23.570Z"
+    },
+    "401909451": {
+      "id": "401909451",
+      "seasonType": "NBA",
+      "home": "Dallas Mavericks",
+      "away": "San Antonio Spurs",
+      "homeScore": "122",
+      "awayScore": "129",
+      "startAt": "2026-12-05T02:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401909451/spurs-mavericks",
+      "publishedAt": "2026-12-05T12:00:01.077Z"
     },
     "401909834": {
       "id": "401909834",
