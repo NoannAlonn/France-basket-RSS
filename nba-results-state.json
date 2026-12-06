@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-05T12:00:01.077Z",
+  "lastBuildAt": "2026-12-06T09:39:45.703Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -1387,6 +1387,28 @@
       "startAt": "2026-12-05T02:30:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401909451/spurs-mavericks",
       "publishedAt": "2026-12-05T12:00:01.077Z"
+    },
+    "401909452": {
+      "id": "401909452",
+      "seasonType": "NBA",
+      "home": "Detroit Pistons",
+      "away": "Boston Celtics",
+      "homeScore": "103",
+      "awayScore": "117",
+      "startAt": "2026-12-06T00:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons",
+      "publishedAt": "2026-12-06T09:39:45.703Z"
+    },
+    "401909453": {
+      "id": "401909453",
+      "seasonType": "NBA",
+      "home": "Portland Trail Blazers",
+      "away": "Memphis Grizzlies",
+      "homeScore": "88",
+      "awayScore": "102",
+      "startAt": "2026-12-06T03:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401909453/grizzlies-trail-blazers",
+      "publishedAt": "2026-12-06T09:39:45.703Z"
     },
     "401909834": {
       "id": "401909834",
