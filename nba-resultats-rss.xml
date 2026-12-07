@@ -5,8 +5,53 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:26:52 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:52:18 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — Orlando Magic 118–105 Cleveland Cavaliers</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401937098/magic-cavaliers</link>
+      <guid isPermaLink="false">nba-result-401937098</guid>
+      <pubDate>Mon, 07 Dec 2026 08:52:18 GMT</pubDate>
+      <description>Résultat final NBA : Orlando Magic 118–105 Cleveland Cavaliers. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
+    <item>
+      <title>Résultat final NBA — Washington Wizards 115–112 New York Knicks</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401937099/wizards-knicks</link>
+      <guid isPermaLink="false">nba-result-401937099</guid>
+      <pubDate>Mon, 07 Dec 2026 08:52:18 GMT</pubDate>
+      <description>Résultat final NBA : Washington Wizards 115–112 New York Knicks. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
+    <item>
+      <title>Résultat final NBA — LA Clippers 104–105 Minnesota Timberwolves</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401937100/clippers-timberwolves</link>
+      <guid isPermaLink="false">nba-result-401937100</guid>
+      <pubDate>Mon, 07 Dec 2026 08:52:18 GMT</pubDate>
+      <description>Résultat final NBA : LA Clippers 104–105 Minnesota Timberwolves. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
+    <item>
+      <title>Résultat final NBA — Los Angeles Lakers 117–113 Oklahoma City Thunder</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401937101/lakers-thunder</link>
+      <guid isPermaLink="false">nba-result-401937101</guid>
+      <pubDate>Mon, 07 Dec 2026 08:52:18 GMT</pubDate>
+      <description>Résultat final NBA : Los Angeles Lakers 117–113 Oklahoma City Thunder. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
+    <item>
+      <title>Résultat final NBA — Sacramento Kings 102–115 Denver Nuggets</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401937102/kings-nuggets</link>
+      <guid isPermaLink="false">nba-result-401937102</guid>
+      <pubDate>Mon, 07 Dec 2026 08:52:18 GMT</pubDate>
+      <description>Résultat final NBA : Sacramento Kings 102–115 Denver Nuggets. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Phoenix Suns 110–121 Houston Rockets</title>
       <link>https://www.espn.com/nba/game/_/gameId/401937096/suns-rockets</link>
@@ -1039,51 +1084,6 @@
       <guid isPermaLink="false">nba-result-401910012</guid>
       <pubDate>Thu, 19 Nov 2026 08:53:24 GMT</pubDate>
       <description>Résultat final NBA : Washington Wizards 103–99 Toronto Raptors. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Detroit Pistons 122–109 New Orleans Pelicans</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910013/pistons-pelicans</link>
-      <guid isPermaLink="false">nba-result-401910013</guid>
-      <pubDate>Thu, 19 Nov 2026 08:53:24 GMT</pubDate>
-      <description>Résultat final NBA : Detroit Pistons 122–109 New Orleans Pelicans. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Atlanta Hawks 117–112 Oklahoma City Thunder</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910014/hawks-thunder</link>
-      <guid isPermaLink="false">nba-result-401910014</guid>
-      <pubDate>Thu, 19 Nov 2026 08:53:24 GMT</pubDate>
-      <description>Résultat final NBA : Atlanta Hawks 117–112 Oklahoma City Thunder. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Boston Celtics 101–105 Denver Nuggets</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910015/celtics-nuggets</link>
-      <guid isPermaLink="false">nba-result-401910015</guid>
-      <pubDate>Thu, 19 Nov 2026 08:53:24 GMT</pubDate>
-      <description>Résultat final NBA : Boston Celtics 101–105 Denver Nuggets. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Golden State Warriors 94–116 Dallas Mavericks</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910016/warriors-mavericks</link>
-      <guid isPermaLink="false">nba-result-401910016</guid>
-      <pubDate>Thu, 19 Nov 2026 08:53:24 GMT</pubDate>
-      <description>Résultat final NBA : Golden State Warriors 94–116 Dallas Mavericks. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Utah Jazz 109–97 Los Angeles Lakers</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910017/jazz-lakers</link>
-      <guid isPermaLink="false">nba-result-401910017</guid>
-      <pubDate>Thu, 19 Nov 2026 08:53:24 GMT</pubDate>
-      <description>Résultat final NBA : Utah Jazz 109–97 Los Angeles Lakers. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>
