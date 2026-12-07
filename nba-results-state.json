@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-06T09:39:45.703Z",
+  "lastBuildAt": "2026-12-07T00:26:52.585Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -4357,6 +4357,28 @@
       "startAt": "2026-10-15T02:30:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401918011/nuggets-clippers",
       "publishedAt": "2026-10-15T08:25:19.414Z"
+    },
+    "401937096": {
+      "id": "401937096",
+      "seasonType": "NBA",
+      "home": "Houston Rockets",
+      "away": "Phoenix Suns",
+      "homeScore": "121",
+      "awayScore": "110",
+      "startAt": "2026-12-06T20:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401937096/suns-rockets",
+      "publishedAt": "2026-12-07T00:26:52.585Z"
+    },
+    "401937097": {
+      "id": "401937097",
+      "seasonType": "NBA",
+      "home": "Utah Jazz",
+      "away": "Milwaukee Bucks",
+      "homeScore": "136",
+      "awayScore": "109",
+      "startAt": "2026-12-06T22:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401937097/bucks-jazz",
+      "publishedAt": "2026-12-07T00:26:52.585Z"
     }
   }
 }

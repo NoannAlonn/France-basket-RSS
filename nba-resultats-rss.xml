@@ -5,8 +5,26 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:39:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:26:52 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — Phoenix Suns 110–121 Houston Rockets</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401937096/suns-rockets</link>
+      <guid isPermaLink="false">nba-result-401937096</guid>
+      <pubDate>Mon, 07 Dec 2026 00:26:52 GMT</pubDate>
+      <description>Résultat final NBA : Phoenix Suns 110–121 Houston Rockets. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
+    <item>
+      <title>Résultat final NBA — Milwaukee Bucks 109–136 Utah Jazz</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401937097/bucks-jazz</link>
+      <guid isPermaLink="false">nba-result-401937097</guid>
+      <pubDate>Mon, 07 Dec 2026 00:26:52 GMT</pubDate>
+      <description>Résultat final NBA : Milwaukee Bucks 109–136 Utah Jazz. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Boston Celtics 117–103 Detroit Pistons</title>
       <link>https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons</link>
@@ -1066,24 +1084,6 @@
       <guid isPermaLink="false">nba-result-401910017</guid>
       <pubDate>Thu, 19 Nov 2026 08:53:24 GMT</pubDate>
       <description>Résultat final NBA : Utah Jazz 109–97 Los Angeles Lakers. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Phoenix Suns 128–107 Sacramento Kings</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910018/suns-kings</link>
-      <guid isPermaLink="false">nba-result-401910018</guid>
-      <pubDate>Thu, 19 Nov 2026 08:53:24 GMT</pubDate>
-      <description>Résultat final NBA : Phoenix Suns 128–107 Sacramento Kings. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — New York Knicks 111–102 Toronto Raptors</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910002/knicks-raptors</link>
-      <guid isPermaLink="false">nba-result-401910002</guid>
-      <pubDate>Wed, 18 Nov 2026 10:45:32 GMT</pubDate>
-      <description>Résultat final NBA : New York Knicks 111–102 Toronto Raptors. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>
