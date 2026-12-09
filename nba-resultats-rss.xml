@@ -5,8 +5,17 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:42:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:29:48 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — San Antonio Spurs 109–91 Memphis Grizzlies</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies</link>
+      <guid isPermaLink="false">nba-result-401937080</guid>
+      <pubDate>Wed, 09 Dec 2026 18:29:48 GMT</pubDate>
+      <description>Résultat final NBA : San Antonio Spurs 109–91 Memphis Grizzlies. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Boston Celtics 111–97 Atlanta Hawks</title>
       <link>https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks</link>
@@ -1075,15 +1084,6 @@
       <guid isPermaLink="false">nba-result-401910022</guid>
       <pubDate>Fri, 20 Nov 2026 07:43:04 GMT</pubDate>
       <description>Résultat final NBA : LA Clippers 112–124 San Antonio Spurs. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Memphis Grizzlies 124–121 Cleveland Cavaliers</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910007/grizzlies-cavaliers</link>
-      <guid isPermaLink="false">nba-result-401910007</guid>
-      <pubDate>Thu, 19 Nov 2026 08:53:24 GMT</pubDate>
-      <description>Résultat final NBA : Memphis Grizzlies 124–121 Cleveland Cavaliers. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>

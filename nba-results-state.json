@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-09T04:42:21.052Z",
+  "lastBuildAt": "2026-12-09T18:29:48.270Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -4368,6 +4368,17 @@
       "startAt": "2026-12-09T00:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks",
       "publishedAt": "2026-12-09T04:42:21.052Z"
+    },
+    "401937080": {
+      "id": "401937080",
+      "seasonType": "NBA",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "homeScore": "91",
+      "awayScore": "109",
+      "startAt": "2026-12-09T02:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies",
+      "publishedAt": "2026-12-09T18:29:48.270Z"
     },
     "401937096": {
       "id": "401937096",
