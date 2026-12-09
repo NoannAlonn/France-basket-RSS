@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-08T07:50:53.140Z",
+  "lastBuildAt": "2026-12-09T04:42:21.052Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -4357,6 +4357,17 @@
       "startAt": "2026-10-15T02:30:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401918011/nuggets-clippers",
       "publishedAt": "2026-10-15T08:25:19.414Z"
+    },
+    "401937079": {
+      "id": "401937079",
+      "seasonType": "NBA",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics",
+      "homeScore": "97",
+      "awayScore": "111",
+      "startAt": "2026-12-09T00:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks",
+      "publishedAt": "2026-12-09T04:42:21.052Z"
     },
     "401937096": {
       "id": "401937096",
