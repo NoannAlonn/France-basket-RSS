@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-11T16:19:28.208Z",
+  "lastBuildAt": "2026-12-12T08:18:17.302Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -1409,6 +1409,17 @@
       "startAt": "2026-12-06T03:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401909453/grizzlies-trail-blazers",
       "publishedAt": "2026-12-06T09:39:45.703Z"
+    },
+    "401909456": {
+      "id": "401909456",
+      "seasonType": "NBA",
+      "home": "Boston Celtics",
+      "away": "San Antonio Spurs",
+      "homeScore": "94",
+      "awayScore": "84",
+      "startAt": "2026-12-12T01:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401909456/spurs-celtics",
+      "publishedAt": "2026-12-12T08:18:17.302Z"
     },
     "401909834": {
       "id": "401909834",
