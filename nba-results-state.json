@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-12T08:18:17.302Z",
+  "lastBuildAt": "2026-12-13T00:20:16.983Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -4236,6 +4236,17 @@
       "startAt": "2026-12-04T03:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910089/jazz-trail-blazers",
       "publishedAt": "2026-12-04T13:35:49.312Z"
+    },
+    "401910090": {
+      "id": "401910090",
+      "seasonType": "NBA",
+      "home": "Memphis Grizzlies",
+      "away": "Milwaukee Bucks",
+      "homeScore": "136",
+      "awayScore": "103",
+      "startAt": "2026-12-12T22:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910090/bucks-grizzlies",
+      "publishedAt": "2026-12-13T00:20:16.983Z"
     },
     "401914101": {
       "id": "401914101",

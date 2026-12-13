@@ -5,8 +5,17 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:18:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:20:16 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — Milwaukee Bucks 103–136 Memphis Grizzlies</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910090/bucks-grizzlies</link>
+      <guid isPermaLink="false">nba-result-401910090</guid>
+      <pubDate>Sun, 13 Dec 2026 00:20:16 GMT</pubDate>
+      <description>Résultat final NBA : Milwaukee Bucks 103–136 Memphis Grizzlies. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — San Antonio Spurs 84–94 Boston Celtics</title>
       <link>https://www.espn.com/nba/game/_/gameId/401909456/spurs-celtics</link>
@@ -1075,15 +1084,6 @@
       <guid isPermaLink="false">nba-result-401910026</guid>
       <pubDate>Sun, 22 Nov 2026 03:27:52 GMT</pubDate>
       <description>Résultat final NBA : Memphis Grizzlies 95–104 Minnesota Timberwolves. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — New Orleans Pelicans 91–114 San Antonio Spurs</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910027/pelicans-spurs</link>
-      <guid isPermaLink="false">nba-result-401910027</guid>
-      <pubDate>Sun, 22 Nov 2026 03:27:52 GMT</pubDate>
-      <description>Résultat final NBA : New Orleans Pelicans 91–114 San Antonio Spurs. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>
