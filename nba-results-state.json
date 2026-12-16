@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-15T15:46:19.125Z",
+  "lastBuildAt": "2026-12-16T07:34:01.815Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -4511,6 +4511,28 @@
       "startAt": "2026-12-15T03:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910114/pelicans-lakers",
       "publishedAt": "2026-12-15T15:46:19.125Z"
+    },
+    "401910115": {
+      "id": "401910115",
+      "seasonType": "NBA",
+      "home": "Cleveland Cavaliers",
+      "away": "San Antonio Spurs",
+      "homeScore": "113",
+      "awayScore": "117",
+      "startAt": "2026-12-16T01:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910115/spurs-cavaliers",
+      "publishedAt": "2026-12-16T07:34:01.815Z"
+    },
+    "401910116": {
+      "id": "401910116",
+      "seasonType": "NBA",
+      "home": "Portland Trail Blazers",
+      "away": "Denver Nuggets",
+      "homeScore": "111",
+      "awayScore": "120",
+      "startAt": "2026-12-16T04:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910116/nuggets-trail-blazers",
+      "publishedAt": "2026-12-16T07:34:01.815Z"
     },
     "401914101": {
       "id": "401914101",

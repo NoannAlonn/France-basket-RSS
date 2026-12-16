@@ -5,8 +5,26 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:46:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:34:01 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — San Antonio Spurs 117–113 Cleveland Cavaliers</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910115/spurs-cavaliers</link>
+      <guid isPermaLink="false">nba-result-401910115</guid>
+      <pubDate>Wed, 16 Dec 2026 07:34:01 GMT</pubDate>
+      <description>Résultat final NBA : San Antonio Spurs 117–113 Cleveland Cavaliers. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
+    <item>
+      <title>Résultat final NBA — Denver Nuggets 120–111 Portland Trail Blazers</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910116/nuggets-trail-blazers</link>
+      <guid isPermaLink="false">nba-result-401910116</guid>
+      <pubDate>Wed, 16 Dec 2026 07:34:01 GMT</pubDate>
+      <description>Résultat final NBA : Denver Nuggets 120–111 Portland Trail Blazers. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Toronto Raptors 99–110 Charlotte Hornets</title>
       <link>https://www.espn.com/nba/game/_/gameId/401910104/raptors-hornets</link>
@@ -1066,24 +1084,6 @@
       <guid isPermaLink="false">nba-result-401909324</guid>
       <pubDate>Thu, 26 Nov 2026 10:44:38 GMT</pubDate>
       <description>Résultat final NBA : Sacramento Kings 110–129 Golden State Warriors. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — San Antonio Spurs 111–116 Portland Trail Blazers</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401909325/spurs-trail-blazers</link>
-      <guid isPermaLink="false">nba-result-401909325</guid>
-      <pubDate>Thu, 26 Nov 2026 10:44:38 GMT</pubDate>
-      <description>Résultat final NBA : San Antonio Spurs 111–116 Portland Trail Blazers. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Miami Heat 104–111 Philadelphia 76ers</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401909317/heat-76ers</link>
-      <guid isPermaLink="false">nba-result-401909317</guid>
-      <pubDate>Thu, 26 Nov 2026 01:57:38 GMT</pubDate>
-      <description>Résultat final NBA : Miami Heat 104–111 Philadelphia 76ers. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>
