@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-17T06:30:22.025Z",
+  "lastBuildAt": "2026-12-18T07:17:42.251Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -4676,6 +4676,39 @@
       "startAt": "2026-12-17T02:47:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves",
       "publishedAt": "2026-12-17T06:30:22.025Z"
+    },
+    "401910130": {
+      "id": "401910130",
+      "seasonType": "NBA",
+      "home": "Indiana Pacers",
+      "away": "Portland Trail Blazers",
+      "homeScore": "100",
+      "awayScore": "108",
+      "startAt": "2026-12-18T00:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910130/trail-blazers-pacers",
+      "publishedAt": "2026-12-18T07:17:42.251Z"
+    },
+    "401910131": {
+      "id": "401910131",
+      "seasonType": "NBA",
+      "home": "Philadelphia 76ers",
+      "away": "Dallas Mavericks",
+      "homeScore": "111",
+      "awayScore": "108",
+      "startAt": "2026-12-18T00:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910131/mavericks-76ers",
+      "publishedAt": "2026-12-18T07:17:42.251Z"
+    },
+    "401910132": {
+      "id": "401910132",
+      "seasonType": "NBA",
+      "home": "Denver Nuggets",
+      "away": "Atlanta Hawks",
+      "homeScore": "115",
+      "awayScore": "122",
+      "startAt": "2026-12-18T02:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910132/hawks-nuggets",
+      "publishedAt": "2026-12-18T07:17:42.251Z"
     },
     "401914101": {
       "id": "401914101",
