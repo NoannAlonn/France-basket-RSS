@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-21T01:24:47.695Z",
+  "lastBuildAt": "2026-12-21T07:42:31.990Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -4918,6 +4918,83 @@
       "startAt": "2026-12-20T21:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910151/suns-grizzlies",
       "publishedAt": "2026-12-21T01:24:47.695Z"
+    },
+    "401910152": {
+      "id": "401910152",
+      "seasonType": "NBA",
+      "home": "Cleveland Cavaliers",
+      "away": "Utah Jazz",
+      "homeScore": "119",
+      "awayScore": "115",
+      "startAt": "2026-12-20T23:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910152/jazz-cavaliers",
+      "publishedAt": "2026-12-21T07:42:31.990Z"
+    },
+    "401910153": {
+      "id": "401910153",
+      "seasonType": "NBA",
+      "home": "Miami Heat",
+      "away": "Sacramento Kings",
+      "homeScore": "119",
+      "awayScore": "107",
+      "startAt": "2026-12-20T23:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910153/kings-heat",
+      "publishedAt": "2026-12-21T07:42:31.990Z"
+    },
+    "401910154": {
+      "id": "401910154",
+      "seasonType": "NBA",
+      "home": "Atlanta Hawks",
+      "away": "Oklahoma City Thunder",
+      "homeScore": "110",
+      "awayScore": "120",
+      "startAt": "2026-12-21T00:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910154/thunder-hawks",
+      "publishedAt": "2026-12-21T07:42:31.990Z"
+    },
+    "401910155": {
+      "id": "401910155",
+      "seasonType": "NBA",
+      "home": "New Orleans Pelicans",
+      "away": "San Antonio Spurs",
+      "homeScore": "96",
+      "awayScore": "109",
+      "startAt": "2026-12-21T00:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910155/spurs-pelicans",
+      "publishedAt": "2026-12-21T07:42:31.990Z"
+    },
+    "401910156": {
+      "id": "401910156",
+      "seasonType": "NBA",
+      "home": "Boston Celtics",
+      "away": "Detroit Pistons",
+      "homeScore": "118",
+      "awayScore": "115",
+      "startAt": "2026-12-21T01:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910156/pistons-celtics",
+      "publishedAt": "2026-12-21T07:42:31.990Z"
+    },
+    "401910157": {
+      "id": "401910157",
+      "seasonType": "NBA",
+      "home": "Milwaukee Bucks",
+      "away": "Golden State Warriors",
+      "homeScore": "101",
+      "awayScore": "116",
+      "startAt": "2026-12-21T01:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910157/warriors-bucks",
+      "publishedAt": "2026-12-21T07:42:31.990Z"
+    },
+    "401910158": {
+      "id": "401910158",
+      "seasonType": "NBA",
+      "home": "LA Clippers",
+      "away": "Indiana Pacers",
+      "homeScore": "124",
+      "awayScore": "132",
+      "startAt": "2026-12-21T03:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910158/pacers-clippers",
+      "publishedAt": "2026-12-21T07:42:31.990Z"
     },
     "401914101": {
       "id": "401914101",
