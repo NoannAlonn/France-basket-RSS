@@ -5,8 +5,26 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:20:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:53:51 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — Indiana Pacers 108–109 Los Angeles Lakers</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910167/pacers-lakers</link>
+      <guid isPermaLink="false">nba-result-401910167</guid>
+      <pubDate>Tue, 22 Dec 2026 11:53:51 GMT</pubDate>
+      <description>Résultat final NBA : Indiana Pacers 108–109 Los Angeles Lakers. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
+    <item>
+      <title>Résultat final NBA — Denver Nuggets 126–88 LA Clippers</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910168/nuggets-clippers</link>
+      <guid isPermaLink="false">nba-result-401910168</guid>
+      <pubDate>Tue, 22 Dec 2026 11:53:51 GMT</pubDate>
+      <description>Résultat final NBA : Denver Nuggets 126–88 LA Clippers. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Philadelphia 76ers 96–107 Charlotte Hornets</title>
       <link>https://www.espn.com/nba/game/_/gameId/401910159/76ers-hornets</link>
@@ -1066,24 +1084,6 @@
       <guid isPermaLink="false">nba-result-401910082</guid>
       <pubDate>Fri, 04 Dec 2026 01:26:23 GMT</pubDate>
       <description>Résultat final NBA : Brooklyn Nets 119–111 Oklahoma City Thunder. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Sacramento Kings 101–116 Phoenix Suns</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910083/kings-suns</link>
-      <guid isPermaLink="false">nba-result-401910083</guid>
-      <pubDate>Fri, 04 Dec 2026 01:26:23 GMT</pubDate>
-      <description>Résultat final NBA : Sacramento Kings 101–116 Phoenix Suns. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Minnesota Timberwolves 124–122 LA Clippers</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910084/timberwolves-clippers</link>
-      <guid isPermaLink="false">nba-result-401910084</guid>
-      <pubDate>Fri, 04 Dec 2026 01:26:23 GMT</pubDate>
-      <description>Résultat final NBA : Minnesota Timberwolves 124–122 LA Clippers. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>

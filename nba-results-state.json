@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-22T04:20:45.099Z",
+  "lastBuildAt": "2026-12-22T11:53:51.546Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -5083,6 +5083,28 @@
       "startAt": "2026-12-22T01:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910166/bucks-spurs",
       "publishedAt": "2026-12-22T04:20:45.099Z"
+    },
+    "401910167": {
+      "id": "401910167",
+      "seasonType": "NBA",
+      "home": "Los Angeles Lakers",
+      "away": "Indiana Pacers",
+      "homeScore": "109",
+      "awayScore": "108",
+      "startAt": "2026-12-22T03:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910167/pacers-lakers",
+      "publishedAt": "2026-12-22T11:53:51.546Z"
+    },
+    "401910168": {
+      "id": "401910168",
+      "seasonType": "NBA",
+      "home": "LA Clippers",
+      "away": "Denver Nuggets",
+      "homeScore": "88",
+      "awayScore": "126",
+      "startAt": "2026-12-22T03:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910168/nuggets-clippers",
+      "publishedAt": "2026-12-22T11:53:51.546Z"
     },
     "401914101": {
       "id": "401914101",
