@@ -5,8 +5,26 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:53:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:40:07 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — Toronto Raptors 102–109 Washington Wizards</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910169/raptors-wizards</link>
+      <guid isPermaLink="false">nba-result-401910169</guid>
+      <pubDate>Wed, 23 Dec 2026 03:40:07 GMT</pubDate>
+      <description>Résultat final NBA : Toronto Raptors 102–109 Washington Wizards. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
+    <item>
+      <title>Résultat final NBA — Detroit Pistons 127–117 Oklahoma City Thunder</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910170/pistons-thunder</link>
+      <guid isPermaLink="false">nba-result-401910170</guid>
+      <pubDate>Wed, 23 Dec 2026 03:40:07 GMT</pubDate>
+      <description>Résultat final NBA : Detroit Pistons 127–117 Oklahoma City Thunder. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Indiana Pacers 108–109 Los Angeles Lakers</title>
       <link>https://www.espn.com/nba/game/_/gameId/401910167/pacers-lakers</link>
@@ -1066,24 +1084,6 @@
       <guid isPermaLink="false">nba-result-401910080</guid>
       <pubDate>Fri, 04 Dec 2026 01:26:23 GMT</pubDate>
       <description>Résultat final NBA : New York Knicks 103–114 Milwaukee Bucks. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Los Angeles Lakers 129–123 New Orleans Pelicans</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910081/lakers-pelicans</link>
-      <guid isPermaLink="false">nba-result-401910081</guid>
-      <pubDate>Fri, 04 Dec 2026 01:26:23 GMT</pubDate>
-      <description>Résultat final NBA : Los Angeles Lakers 129–123 New Orleans Pelicans. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Brooklyn Nets 119–111 Oklahoma City Thunder</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910082/nets-thunder</link>
-      <guid isPermaLink="false">nba-result-401910082</guid>
-      <pubDate>Fri, 04 Dec 2026 01:26:23 GMT</pubDate>
-      <description>Résultat final NBA : Brooklyn Nets 119–111 Oklahoma City Thunder. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>
