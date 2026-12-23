@@ -5,8 +5,17 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:40:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:57:20 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — Dallas Mavericks 128–118 Golden State Warriors</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910171/mavericks-warriors</link>
+      <guid isPermaLink="false">nba-result-401910171</guid>
+      <pubDate>Wed, 23 Dec 2026 10:57:20 GMT</pubDate>
+      <description>Résultat final NBA : Dallas Mavericks 128–118 Golden State Warriors. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Toronto Raptors 102–109 Washington Wizards</title>
       <link>https://www.espn.com/nba/game/_/gameId/401910169/raptors-wizards</link>
@@ -1075,15 +1084,6 @@
       <guid isPermaLink="false">nba-result-401910079</guid>
       <pubDate>Fri, 04 Dec 2026 01:26:23 GMT</pubDate>
       <description>Résultat final NBA : Orlando Magic 104–96 Dallas Mavericks. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — New York Knicks 103–114 Milwaukee Bucks</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910080/knicks-bucks</link>
-      <guid isPermaLink="false">nba-result-401910080</guid>
-      <pubDate>Fri, 04 Dec 2026 01:26:23 GMT</pubDate>
-      <description>Résultat final NBA : New York Knicks 103–114 Milwaukee Bucks. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>

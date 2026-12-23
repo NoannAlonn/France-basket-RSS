@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-23T03:40:07.039Z",
+  "lastBuildAt": "2026-12-23T10:57:20.283Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -5127,6 +5127,17 @@
       "startAt": "2026-12-23T01:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910170/pistons-thunder",
       "publishedAt": "2026-12-23T03:40:07.039Z"
+    },
+    "401910171": {
+      "id": "401910171",
+      "seasonType": "NBA",
+      "home": "Golden State Warriors",
+      "away": "Dallas Mavericks",
+      "homeScore": "118",
+      "awayScore": "128",
+      "startAt": "2026-12-23T03:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910171/mavericks-warriors",
+      "publishedAt": "2026-12-23T10:57:20.283Z"
     },
     "401914101": {
       "id": "401914101",
