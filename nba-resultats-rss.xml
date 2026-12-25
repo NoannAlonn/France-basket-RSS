@@ -5,8 +5,17 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:54:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:45:04 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — San Antonio Spurs 93–91 New York Knicks</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks</link>
+      <guid isPermaLink="false">nba-result-401909097</guid>
+      <pubDate>Fri, 25 Dec 2026 21:45:04 GMT</pubDate>
+      <description>Résultat final NBA : San Antonio Spurs 93–91 New York Knicks. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Portland Trail Blazers 104–107 Boston Celtics</title>
       <link>https://www.espn.com/nba/game/_/gameId/401910175/trail-blazers-celtics</link>
@@ -1075,15 +1084,6 @@
       <guid isPermaLink="false">nba-result-401937099</guid>
       <pubDate>Mon, 07 Dec 2026 08:52:18 GMT</pubDate>
       <description>Résultat final NBA : Washington Wizards 115–112 New York Knicks. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — LA Clippers 104–105 Minnesota Timberwolves</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401937100/clippers-timberwolves</link>
-      <guid isPermaLink="false">nba-result-401937100</guid>
-      <pubDate>Mon, 07 Dec 2026 08:52:18 GMT</pubDate>
-      <description>Résultat final NBA : LA Clippers 104–105 Minnesota Timberwolves. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>

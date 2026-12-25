@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-24T09:54:05.856Z",
+  "lastBuildAt": "2026-12-25T21:45:04.323Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -705,6 +705,17 @@
       "startAt": "2026-10-24T01:30:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401909096/rockets-spurs",
       "publishedAt": "2026-10-24T06:32:49.349Z"
+    },
+    "401909097": {
+      "id": "401909097",
+      "seasonType": "NBA",
+      "home": "New York Knicks",
+      "away": "San Antonio Spurs",
+      "homeScore": "91",
+      "awayScore": "93",
+      "startAt": "2026-12-25T17:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks",
+      "publishedAt": "2026-12-25T21:45:04.323Z"
     },
     "401909277": {
       "id": "401909277",
