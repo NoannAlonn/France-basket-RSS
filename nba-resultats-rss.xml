@@ -5,8 +5,17 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:00:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:50:54 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — Portland Trail Blazers 113–123 Washington Wizards</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910187/trail-blazers-wizards</link>
+      <guid isPermaLink="false">nba-result-401910187</guid>
+      <pubDate>Sat, 26 Dec 2026 22:50:54 GMT</pubDate>
+      <description>Résultat final NBA : Portland Trail Blazers 113–123 Washington Wizards. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Oklahoma City Thunder 114–107 Minnesota Timberwolves</title>
       <link>https://www.espn.com/nba/game/_/gameId/401909100/thunder-timberwolves</link>
@@ -1075,15 +1084,6 @@
       <guid isPermaLink="false">nba-result-401937103</guid>
       <pubDate>Tue, 08 Dec 2026 07:50:53 GMT</pubDate>
       <description>Résultat final NBA : Miami Heat 110–138 Indiana Pacers. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Charlotte Hornets 111–117 Toronto Raptors</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401937104/hornets-raptors</link>
-      <guid isPermaLink="false">nba-result-401937104</guid>
-      <pubDate>Tue, 08 Dec 2026 07:50:53 GMT</pubDate>
-      <description>Résultat final NBA : Charlotte Hornets 111–117 Toronto Raptors. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>

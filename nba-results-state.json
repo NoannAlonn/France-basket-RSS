@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-26T08:00:10.872Z",
+  "lastBuildAt": "2026-12-26T22:50:54.259Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -5358,6 +5358,17 @@
       "startAt": "2026-12-24T03:30:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910186/warriors-clippers",
       "publishedAt": "2026-12-24T09:54:05.856Z"
+    },
+    "401910187": {
+      "id": "401910187",
+      "seasonType": "NBA",
+      "home": "Washington Wizards",
+      "away": "Portland Trail Blazers",
+      "homeScore": "123",
+      "awayScore": "113",
+      "startAt": "2026-12-26T18:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910187/trail-blazers-wizards",
+      "publishedAt": "2026-12-26T22:50:54.259Z"
     },
     "401914101": {
       "id": "401914101",
