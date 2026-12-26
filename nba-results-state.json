@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-25T21:45:04.323Z",
+  "lastBuildAt": "2026-12-26T01:51:09.583Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -716,6 +716,28 @@
       "startAt": "2026-12-25T17:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks",
       "publishedAt": "2026-12-25T21:45:04.323Z"
+    },
+    "401909098": {
+      "id": "401909098",
+      "seasonType": "NBA",
+      "home": "Boston Celtics",
+      "away": "Miami Heat",
+      "homeScore": "131",
+      "awayScore": "85",
+      "startAt": "2026-12-25T19:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401909098/heat-celtics",
+      "publishedAt": "2026-12-26T01:51:09.583Z"
+    },
+    "401909099": {
+      "id": "401909099",
+      "seasonType": "NBA",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "homeScore": "104",
+      "awayScore": "126",
+      "startAt": "2026-12-25T22:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401909099/76ers-lakers",
+      "publishedAt": "2026-12-26T01:51:09.583Z"
     },
     "401909277": {
       "id": "401909277",
