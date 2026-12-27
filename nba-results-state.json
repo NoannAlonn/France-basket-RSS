@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-26T22:50:54.259Z",
+  "lastBuildAt": "2026-12-27T02:09:22.304Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -5369,6 +5369,39 @@
       "startAt": "2026-12-26T18:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910187/trail-blazers-wizards",
       "publishedAt": "2026-12-26T22:50:54.259Z"
+    },
+    "401910188": {
+      "id": "401910188",
+      "seasonType": "NBA",
+      "home": "Atlanta Hawks",
+      "away": "Charlotte Hornets",
+      "homeScore": "107",
+      "awayScore": "111",
+      "startAt": "2026-12-26T20:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910188/hornets-hawks",
+      "publishedAt": "2026-12-27T02:09:22.304Z"
+    },
+    "401910189": {
+      "id": "401910189",
+      "seasonType": "NBA",
+      "home": "Utah Jazz",
+      "away": "Indiana Pacers",
+      "homeScore": "114",
+      "awayScore": "118",
+      "startAt": "2026-12-26T22:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910189/pacers-jazz",
+      "publishedAt": "2026-12-27T02:09:22.304Z"
+    },
+    "401910190": {
+      "id": "401910190",
+      "seasonType": "NBA",
+      "home": "Brooklyn Nets",
+      "away": "New Orleans Pelicans",
+      "homeScore": "113",
+      "awayScore": "110",
+      "startAt": "2026-12-26T23:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910190/pelicans-nets",
+      "publishedAt": "2026-12-27T02:09:22.304Z"
     },
     "401914101": {
       "id": "401914101",
