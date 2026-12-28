@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-27T08:51:44.973Z",
+  "lastBuildAt": "2026-12-28T00:05:06.442Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -5446,6 +5446,17 @@
       "startAt": "2026-12-27T03:30:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910194/grizzlies-clippers",
       "publishedAt": "2026-12-27T08:51:44.973Z"
+    },
+    "401910195": {
+      "id": "401910195",
+      "seasonType": "NBA",
+      "home": "Houston Rockets",
+      "away": "Oklahoma City Thunder",
+      "homeScore": "102",
+      "awayScore": "119",
+      "startAt": "2026-12-27T20:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910195/thunder-rockets",
+      "publishedAt": "2026-12-28T00:05:06.442Z"
     },
     "401914101": {
       "id": "401914101",

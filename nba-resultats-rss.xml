@@ -5,8 +5,17 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:51:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:05:06 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — Oklahoma City Thunder 119–102 Houston Rockets</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910195/thunder-rockets</link>
+      <guid isPermaLink="false">nba-result-401910195</guid>
+      <pubDate>Mon, 28 Dec 2026 00:05:06 GMT</pubDate>
+      <description>Résultat final NBA : Oklahoma City Thunder 119–102 Houston Rockets. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Toronto Raptors 84–94 Orlando Magic</title>
       <link>https://www.espn.com/nba/game/_/gameId/401910191/raptors-magic</link>
@@ -1075,15 +1084,6 @@
       <guid isPermaLink="false">nba-result-401937114</guid>
       <pubDate>Fri, 11 Dec 2026 16:19:28 GMT</pubDate>
       <description>Résultat final NBA : Denver Nuggets 117–142 Golden State Warriors. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Utah Jazz 120–119 Los Angeles Lakers</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401937115/jazz-lakers</link>
-      <guid isPermaLink="false">nba-result-401937115</guid>
-      <pubDate>Fri, 11 Dec 2026 16:19:28 GMT</pubDate>
-      <description>Résultat final NBA : Utah Jazz 120–119 Los Angeles Lakers. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>
