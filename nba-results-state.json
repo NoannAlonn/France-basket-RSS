@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-28T06:10:59.762Z",
+  "lastBuildAt": "2026-12-29T07:48:52.862Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -5578,6 +5578,50 @@
       "startAt": "2026-12-28T02:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910206/grizzlies-lakers",
       "publishedAt": "2026-12-28T06:10:59.762Z"
+    },
+    "401910207": {
+      "id": "401910207",
+      "seasonType": "NBA",
+      "home": "Toronto Raptors",
+      "away": "New Orleans Pelicans",
+      "homeScore": "108",
+      "awayScore": "95",
+      "startAt": "2026-12-29T00:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910207/pelicans-raptors",
+      "publishedAt": "2026-12-29T07:48:52.862Z"
+    },
+    "401910208": {
+      "id": "401910208",
+      "seasonType": "NBA",
+      "home": "Boston Celtics",
+      "away": "Cleveland Cavaliers",
+      "homeScore": "134",
+      "awayScore": "120",
+      "startAt": "2026-12-29T01:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics",
+      "publishedAt": "2026-12-29T07:48:52.862Z"
+    },
+    "401910209": {
+      "id": "401910209",
+      "seasonType": "NBA",
+      "home": "Phoenix Suns",
+      "away": "Golden State Warriors",
+      "homeScore": "110",
+      "awayScore": "107",
+      "startAt": "2026-12-29T02:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910209/warriors-suns",
+      "publishedAt": "2026-12-29T07:48:52.862Z"
+    },
+    "401910210": {
+      "id": "401910210",
+      "seasonType": "NBA",
+      "home": "Denver Nuggets",
+      "away": "Minnesota Timberwolves",
+      "homeScore": "101",
+      "awayScore": "113",
+      "startAt": "2026-12-29T03:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910210/timberwolves-nuggets",
+      "publishedAt": "2026-12-29T07:48:52.862Z"
     },
     "401914101": {
       "id": "401914101",
