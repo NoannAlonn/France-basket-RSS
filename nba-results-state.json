@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-29T07:48:52.862Z",
+  "lastBuildAt": "2026-12-30T02:44:10.174Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -5622,6 +5622,39 @@
       "startAt": "2026-12-29T03:30:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910210/timberwolves-nuggets",
       "publishedAt": "2026-12-29T07:48:52.862Z"
+    },
+    "401910211": {
+      "id": "401910211",
+      "seasonType": "NBA",
+      "home": "Atlanta Hawks",
+      "away": "Chicago Bulls",
+      "homeScore": "112",
+      "awayScore": "111",
+      "startAt": "2026-12-30T00:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910211/bulls-hawks",
+      "publishedAt": "2026-12-30T02:44:10.174Z"
+    },
+    "401910212": {
+      "id": "401910212",
+      "seasonType": "NBA",
+      "home": "Charlotte Hornets",
+      "away": "Orlando Magic",
+      "homeScore": "102",
+      "awayScore": "79",
+      "startAt": "2026-12-30T00:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910212/magic-hornets",
+      "publishedAt": "2026-12-30T02:44:10.174Z"
+    },
+    "401910213": {
+      "id": "401910213",
+      "seasonType": "NBA",
+      "home": "Indiana Pacers",
+      "away": "LA Clippers",
+      "homeScore": "120",
+      "awayScore": "118",
+      "startAt": "2026-12-30T00:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910213/clippers-pacers",
+      "publishedAt": "2026-12-30T02:44:10.174Z"
     },
     "401914101": {
       "id": "401914101",
