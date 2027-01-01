@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2027-01-01T00:22:38.212Z",
+  "lastBuildAt": "2027-01-01T07:26:24.912Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -5842,6 +5842,50 @@
       "startAt": "2026-12-31T21:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910230/nuggets-timberwolves",
       "publishedAt": "2027-01-01T00:22:38.212Z"
+    },
+    "401910231": {
+      "id": "401910231",
+      "seasonType": "NBA",
+      "home": "Sacramento Kings",
+      "away": "Brooklyn Nets",
+      "homeScore": "105",
+      "awayScore": "129",
+      "startAt": "2026-12-31T23:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910231/nets-kings",
+      "publishedAt": "2027-01-01T07:26:24.912Z"
+    },
+    "401910232": {
+      "id": "401910232",
+      "seasonType": "NBA",
+      "home": "New Orleans Pelicans",
+      "away": "Los Angeles Lakers",
+      "homeScore": "111",
+      "awayScore": "116",
+      "startAt": "2027-01-01T01:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910232/lakers-pelicans",
+      "publishedAt": "2027-01-01T07:26:24.912Z"
+    },
+    "401910233": {
+      "id": "401910233",
+      "seasonType": "NBA",
+      "home": "Oklahoma City Thunder",
+      "away": "Miami Heat",
+      "homeScore": "114",
+      "awayScore": "109",
+      "startAt": "2027-01-01T01:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910233/heat-thunder",
+      "publishedAt": "2027-01-01T07:26:24.912Z"
+    },
+    "401910234": {
+      "id": "401910234",
+      "seasonType": "NBA",
+      "home": "Phoenix Suns",
+      "away": "New York Knicks",
+      "homeScore": "121",
+      "awayScore": "102",
+      "startAt": "2027-01-01T02:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910234/knicks-suns",
+      "publishedAt": "2027-01-01T07:26:24.912Z"
     },
     "401914101": {
       "id": "401914101",
