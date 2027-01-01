@@ -5,8 +5,53 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:38:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:22:38 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — San Antonio Spurs 115–93 Charlotte Hornets</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets</link>
+      <guid isPermaLink="false">nba-result-401910226</guid>
+      <pubDate>Fri, 01 Jan 2027 00:22:38 GMT</pubDate>
+      <description>Résultat final NBA : San Antonio Spurs 115–93 Charlotte Hornets. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
+    <item>
+      <title>Résultat final NBA — Milwaukee Bucks 111–128 Atlanta Hawks</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910227/bucks-hawks</link>
+      <guid isPermaLink="false">nba-result-401910227</guid>
+      <pubDate>Fri, 01 Jan 2027 00:22:38 GMT</pubDate>
+      <description>Résultat final NBA : Milwaukee Bucks 111–128 Atlanta Hawks. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
+    <item>
+      <title>Résultat final NBA — LA Clippers 123–135 Cleveland Cavaliers</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers</link>
+      <guid isPermaLink="false">nba-result-401910228</guid>
+      <pubDate>Fri, 01 Jan 2027 00:22:38 GMT</pubDate>
+      <description>Résultat final NBA : LA Clippers 123–135 Cleveland Cavaliers. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
+    <item>
+      <title>Résultat final NBA — Orlando Magic 135–110 Indiana Pacers</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910229/magic-pacers</link>
+      <guid isPermaLink="false">nba-result-401910229</guid>
+      <pubDate>Fri, 01 Jan 2027 00:22:38 GMT</pubDate>
+      <description>Résultat final NBA : Orlando Magic 135–110 Indiana Pacers. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
+    <item>
+      <title>Résultat final NBA — Denver Nuggets 123–114 Minnesota Timberwolves</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910230/nuggets-timberwolves</link>
+      <guid isPermaLink="false">nba-result-401910230</guid>
+      <pubDate>Fri, 01 Jan 2027 00:22:38 GMT</pubDate>
+      <description>Résultat final NBA : Denver Nuggets 123–114 Minnesota Timberwolves. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Philadelphia 76ers 117–123 Phoenix Suns</title>
       <link>https://www.espn.com/nba/game/_/gameId/401910223/76ers-suns</link>
@@ -1039,51 +1084,6 @@
       <guid isPermaLink="false">nba-result-401910115</guid>
       <pubDate>Wed, 16 Dec 2026 07:34:01 GMT</pubDate>
       <description>Résultat final NBA : San Antonio Spurs 117–113 Cleveland Cavaliers. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Denver Nuggets 120–111 Portland Trail Blazers</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910116/nuggets-trail-blazers</link>
-      <guid isPermaLink="false">nba-result-401910116</guid>
-      <pubDate>Wed, 16 Dec 2026 07:34:01 GMT</pubDate>
-      <description>Résultat final NBA : Denver Nuggets 120–111 Portland Trail Blazers. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Toronto Raptors 99–110 Charlotte Hornets</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910104/raptors-hornets</link>
-      <guid isPermaLink="false">nba-result-401910104</guid>
-      <pubDate>Tue, 15 Dec 2026 15:46:19 GMT</pubDate>
-      <description>Résultat final NBA : Toronto Raptors 99–110 Charlotte Hornets. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Brooklyn Nets 108–106 Detroit Pistons</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910105/nets-pistons</link>
-      <guid isPermaLink="false">nba-result-401910105</guid>
-      <pubDate>Tue, 15 Dec 2026 15:46:19 GMT</pubDate>
-      <description>Résultat final NBA : Brooklyn Nets 108–106 Detroit Pistons. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Philadelphia 76ers 101–133 Orlando Magic</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910106/76ers-magic</link>
-      <guid isPermaLink="false">nba-result-401910106</guid>
-      <pubDate>Tue, 15 Dec 2026 15:46:19 GMT</pubDate>
-      <description>Résultat final NBA : Philadelphia 76ers 101–133 Orlando Magic. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — Washington Wizards 103–134 Boston Celtics</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910107/wizards-celtics</link>
-      <guid isPermaLink="false">nba-result-401910107</guid>
-      <pubDate>Tue, 15 Dec 2026 15:46:19 GMT</pubDate>
-      <description>Résultat final NBA : Washington Wizards 103–134 Boston Celtics. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>

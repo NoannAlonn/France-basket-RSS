@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2026-12-31T11:38:07.616Z",
+  "lastBuildAt": "2027-01-01T00:22:38.212Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -5787,6 +5787,61 @@
       "startAt": "2026-12-31T03:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910225/rockets-warriors",
       "publishedAt": "2026-12-31T11:38:07.616Z"
+    },
+    "401910226": {
+      "id": "401910226",
+      "seasonType": "NBA",
+      "home": "Charlotte Hornets",
+      "away": "San Antonio Spurs",
+      "homeScore": "93",
+      "awayScore": "115",
+      "startAt": "2026-12-31T18:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets",
+      "publishedAt": "2027-01-01T00:22:38.212Z"
+    },
+    "401910227": {
+      "id": "401910227",
+      "seasonType": "NBA",
+      "home": "Atlanta Hawks",
+      "away": "Milwaukee Bucks",
+      "homeScore": "128",
+      "awayScore": "111",
+      "startAt": "2026-12-31T20:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910227/bucks-hawks",
+      "publishedAt": "2027-01-01T00:22:38.212Z"
+    },
+    "401910228": {
+      "id": "401910228",
+      "seasonType": "NBA",
+      "home": "Cleveland Cavaliers",
+      "away": "LA Clippers",
+      "homeScore": "135",
+      "awayScore": "123",
+      "startAt": "2026-12-31T20:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910228/clippers-cavaliers",
+      "publishedAt": "2027-01-01T00:22:38.212Z"
+    },
+    "401910229": {
+      "id": "401910229",
+      "seasonType": "NBA",
+      "home": "Indiana Pacers",
+      "away": "Orlando Magic",
+      "homeScore": "110",
+      "awayScore": "135",
+      "startAt": "2026-12-31T20:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910229/magic-pacers",
+      "publishedAt": "2027-01-01T00:22:38.212Z"
+    },
+    "401910230": {
+      "id": "401910230",
+      "seasonType": "NBA",
+      "home": "Minnesota Timberwolves",
+      "away": "Denver Nuggets",
+      "homeScore": "114",
+      "awayScore": "123",
+      "startAt": "2026-12-31T21:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910230/nuggets-timberwolves",
+      "publishedAt": "2027-01-01T00:22:38.212Z"
     },
     "401914101": {
       "id": "401914101",
