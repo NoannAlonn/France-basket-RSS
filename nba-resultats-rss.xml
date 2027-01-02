@@ -5,8 +5,17 @@
     <link>https://raw.githubusercontent.com/NoannAlonn/France-basket-RSS/main/nba-resultats-rss.xml</link>
     <description>Résultats finaux de tous les matchs NBA des conférences Est et Ouest, hors pré-saison.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:26:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:42:06 GMT</lastBuildDate>
     <generator>NBA RSS sur GitHub</generator>
+    <item>
+      <title>Résultat final NBA — San Antonio Spurs 120–101 Washington Wizards</title>
+      <link>https://www.espn.com/nba/game/_/gameId/401910235/spurs-wizards</link>
+      <guid isPermaLink="false">nba-result-401910235</guid>
+      <pubDate>Sat, 02 Jan 2027 02:42:06 GMT</pubDate>
+      <description>Résultat final NBA : San Antonio Spurs 120–101 Washington Wizards. NBA.</description>
+      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
+    </item>
+
     <item>
       <title>Résultat final NBA — Brooklyn Nets 129–105 Sacramento Kings</title>
       <link>https://www.espn.com/nba/game/_/gameId/401910231/nets-kings</link>
@@ -1075,15 +1084,6 @@
       <guid isPermaLink="false">nba-result-401910125</guid>
       <pubDate>Thu, 17 Dec 2026 06:30:22 GMT</pubDate>
       <description>Résultat final NBA : Miami Heat 106–113 Memphis Grizzlies. NBA.</description>
-      <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
-    </item>
-
-    <item>
-      <title>Résultat final NBA — New York Knicks 114–113 New Orleans Pelicans</title>
-      <link>https://www.espn.com/nba/game/_/gameId/401910126/knicks-pelicans</link>
-      <guid isPermaLink="false">nba-result-401910126</guid>
-      <pubDate>Thu, 17 Dec 2026 06:30:22 GMT</pubDate>
-      <description>Résultat final NBA : New York Knicks 114–113 New Orleans Pelicans. NBA.</description>
       <source url="https://www.espn.com/nba/scoreboard">ESPN NBA</source>
     </item>
   </channel>

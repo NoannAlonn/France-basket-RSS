@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2027-01-01T07:26:24.912Z",
+  "lastBuildAt": "2027-01-02T02:42:06.594Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -5886,6 +5886,17 @@
       "startAt": "2027-01-01T02:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910234/knicks-suns",
       "publishedAt": "2027-01-01T07:26:24.912Z"
+    },
+    "401910235": {
+      "id": "401910235",
+      "seasonType": "NBA",
+      "home": "Washington Wizards",
+      "away": "San Antonio Spurs",
+      "homeScore": "101",
+      "awayScore": "120",
+      "startAt": "2027-01-01T22:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910235/spurs-wizards",
+      "publishedAt": "2027-01-02T02:42:06.594Z"
     },
     "401914101": {
       "id": "401914101",
