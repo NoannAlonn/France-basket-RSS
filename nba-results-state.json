@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastBuildAt": "2027-01-02T02:42:06.594Z",
+  "lastBuildAt": "2027-01-02T09:38:05.509Z",
   "results": {
     "401898388": {
       "id": "401898388",
@@ -5897,6 +5897,61 @@
       "startAt": "2027-01-01T22:00:00.000Z",
       "link": "https://www.espn.com/nba/game/_/gameId/401910235/spurs-wizards",
       "publishedAt": "2027-01-02T02:42:06.594Z"
+    },
+    "401910236": {
+      "id": "401910236",
+      "seasonType": "NBA",
+      "home": "Detroit Pistons",
+      "away": "Orlando Magic",
+      "homeScore": "119",
+      "awayScore": "104",
+      "startAt": "2027-01-02T00:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910236/magic-pistons",
+      "publishedAt": "2027-01-02T09:38:05.509Z"
+    },
+    "401910237": {
+      "id": "401910237",
+      "seasonType": "NBA",
+      "home": "Toronto Raptors",
+      "away": "LA Clippers",
+      "homeScore": "130",
+      "awayScore": "95",
+      "startAt": "2027-01-02T00:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910237/clippers-raptors",
+      "publishedAt": "2027-01-02T09:38:05.509Z"
+    },
+    "401910238": {
+      "id": "401910238",
+      "seasonType": "NBA",
+      "home": "Milwaukee Bucks",
+      "away": "Philadelphia 76ers",
+      "homeScore": "101",
+      "awayScore": "113",
+      "startAt": "2027-01-02T01:00:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910238/76ers-bucks",
+      "publishedAt": "2027-01-02T09:38:05.509Z"
+    },
+    "401910239": {
+      "id": "401910239",
+      "seasonType": "NBA",
+      "home": "Houston Rockets",
+      "away": "Dallas Mavericks",
+      "homeScore": "104",
+      "awayScore": "114",
+      "startAt": "2027-01-02T01:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910239/mavericks-rockets",
+      "publishedAt": "2027-01-02T09:38:05.509Z"
+    },
+    "401910240": {
+      "id": "401910240",
+      "seasonType": "NBA",
+      "home": "Utah Jazz",
+      "away": "Boston Celtics",
+      "homeScore": "107",
+      "awayScore": "121",
+      "startAt": "2027-01-02T02:30:00.000Z",
+      "link": "https://www.espn.com/nba/game/_/gameId/401910240/celtics-jazz",
+      "publishedAt": "2027-01-02T09:38:05.509Z"
     },
     "401914101": {
       "id": "401914101",
